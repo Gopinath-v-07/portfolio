@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopinath V — Software Engineer & AI Developer</title>
+    <meta name="description" content="Portfolio of Gopinath V, a passionate Software Engineer specializing in Web Development, Machine Learning, and Generative AI.">
+    <meta name="theme-color" content="#7c3aed">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- DevIcons -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll To Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="loader-content">
+            <div class="circular-loader">
+                <svg class="loader-svg" viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="loaderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" class="loader-circle-track"></circle>
+                    <circle cx="50" cy="50" r="45" class="loader-circle-progress"></circle>
+                </svg>
+                <span class="loader-letter">G</span>
+            </div>
+            <p class="loader-text">Loading Portfolio</p>
+        </div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bg-elements">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-links" id="nav-links">
+            <a href="#home" class="nav-item">Home</a>
+            <a href="#about" class="nav-item">About</a>
+            <a href="#education" class="nav-item">Education</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#experience" class="nav-item">Experience</a>
+            <a href="#certifications" class="nav-item">Certifications</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#contact" class="btn-primary-outline nav-item">Contact</a>
+        </div>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ======================== HERO ======================== -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="greeting-badge">
+                    <span class="dot"></span>
+                    Available for opportunities
+                </div>
+                <h1 class="name">Gopinath V</h1>
+                <h2 class="designation">Software Engineer</h2>
+                <p class="hero-desc">
+                    Building modern, responsive web applications and exploring the frontiers of <strong>Machine Learning</strong> and <strong>Generative AI</strong>.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="9">0</span>
+                        <span class="stat-label">Tech Skills</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1">0</span>
+                        <span class="stat-label">Internship</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">
+                        <span class="btn-shine"></span>
+                        <i class="fa-solid fa-rocket"></i> View My Work
+                    </a>
+                    <a href="Data/SOFTWARE%20ENGINEER.pdf" class="btn-secondary" download>
+                        <i class="fa-solid fa-download"></i> Resume
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i class="fa-solid fa-paper-plane"></i> Contact
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="profile-frame">
+                    <img src="Data/profile.jpeg" alt="Gopinath V" class="profile-img">
+                    <div class="profile-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== ABOUT ======================== -->
+        <section id="about" class="about">
+            <div class="section-header fade-in">
+                <h2>About Me</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">A little about who I am and what drives me.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text tilt-element fade-in">
+                    <p>I am a highly motivated <strong>Software Engineer</strong> pursuing a B.E. in Computer Science Engineering at SNS College of Engineering, with a specialization in IoT, Cyber Security, and Blockchain Technology. With a strong foundation in modern web development and growing expertise in AI technologies, I build solutions that are functional, visually engaging, and user-centered. I focus on writing clean, efficient code and delivering meaningful digital experiences.</p>
+                </div>
+                <div class="about-highlights stagger fade-in">
+                    <div class="highlight-item tilt-element">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div>
+                            <h4>Web Development</h4>
+                            <p>Crafting responsive, modern UIs with HTML, CSS, JS & React</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item tilt-element">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <div>
+                            <h4>AI & Machine Learning</h4>
+                            <p>Building intelligent systems with Python & Gen AI tools</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item tilt-element">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <div>
+                            <h4>Problem Solving</h4>
+                            <p>Turning complex challenges into elegant, scalable solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== EDUCATION ======================== -->
+        <section id="education" class="education">
+            <div class="section-header fade-in">
+                <h2>Education</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">My academic qualifications and achievements.</p>
+            </div>
+            <div class="education-roadmap fade-in">
+                <div class="roadmap-item">
+                    <div class="roadmap-dot active"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-year">2024 – 2028</div>
+                        <h3>BE — Computer Science Engineering</h3>
+                        <p class="roadmap-institution">SNS College of Engineering</p>
+                        <p class="roadmap-detail">Specialization: IoT, Cyber Security & Blockchain</p>
+                        <span class="roadmap-cgpa">CGPA: 8.06</span>
+                    </div>
+                </div>
+                <div class="roadmap-connector"></div>
+                <div class="roadmap-item">
+                    <div class="roadmap-dot"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-year">Completed</div>
+                        <h3>Higher Secondary (12th)</h3>
+                        <p class="roadmap-institution">Government Higher Secondary School</p>
+                        <p class="roadmap-detail">Venkattampatti</p>
+                        <span class="roadmap-score">Score: 75%</span>
+                    </div>
+                </div>
+                <div class="roadmap-connector"></div>
+                <div class="roadmap-item">
+                    <div class="roadmap-dot"></div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-year">Completed</div>
+                        <h3>Secondary School (10th)</h3>
+                        <p class="roadmap-institution">Government Higher Secondary School</p>
+                        <p class="roadmap-detail">Venkattampatti</p>
+                        <span class="roadmap-score">Score: 80%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== SKILLS ======================== -->
+        <section id="skills" class="skills">
+            <div class="section-header fade-in">
+                <h2>Tech Skills</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">Technologies and tools I work with.</p>
+            </div>
+            <div class="skills-grid fade-in stagger">
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-html5-plain colored skill-icon"></i>
+                    </div>
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-css3-plain colored skill-icon"></i>
+                    </div>
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-javascript-plain colored skill-icon"></i>
+                    </div>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-react-original colored skill-icon"></i>
+                    </div>
+                    <span>React</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-python-plain colored skill-icon"></i>
+                    </div>
+                    <span>Python</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="fa-solid fa-share-nodes skill-icon" style="color:#FF6C37; -webkit-text-fill-color:initial; background:none;"></i>
+                    </div>
+                    <span>N8n</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="fa-solid fa-brain skill-icon" style="color:#ec4899; -webkit-text-fill-color:initial; background:none;"></i>
+                    </div>
+                    <span>Machine Learning</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="fa-solid fa-robot skill-icon" style="color:#7c3aed; -webkit-text-fill-color:initial; background:none;"></i>
+                    </div>
+                    <span>Gen AI</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="fa-solid fa-database skill-icon" style="color:#06b6d4; -webkit-text-fill-color:initial; background:none;"></i>
+                    </div>
+                    <span>RAG</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-mongodb-plain colored skill-icon"></i>
+                    </div>
+                    <span>MongoDB</span>
+                </div>
+                <div class="skill-card tilt-element">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon-bg"></div>
+                        <i class="devicon-postgresql-plain colored skill-icon"></i>
+                    </div>
+                    <span>PostgreSQL</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== EXPERIENCE ======================== -->
+        <section id="experience" class="experience">
+            <div class="section-header fade-in">
+                <h2>Experience</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">Professional experience that shaped my skills.</p>
+            </div>
+            <div class="experience-content tilt-element fade-in">
+                <div class="exp-meta">
+                    <div class="exp-title-group">
+                        <h3>Web Developer Intern</h3>
+                        <span class="company"><i class="fa-solid fa-building"></i> Internpe</span>
+                    </div>
+                    <span class="exp-period"><i class="fa-solid fa-calendar-days" style="margin-right:5px;"></i>2024</span>
+                </div>
+                <p class="exp-desc">Worked on developing and maintaining web applications, learning modern web development practices, and applying design principles to create engaging user interfaces. Gained hands-on experience with real-world development workflows and collaborative teamwork.</p>
+                <div class="exp-tags">
+                    <span class="exp-tag">HTML & CSS</span>
+                    <span class="exp-tag">JavaScript</span>
+                    <span class="exp-tag">Responsive Design</span>
+                    <span class="exp-tag">UI/UX</span>
+                    <span class="exp-tag">Web Development</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CERTIFICATIONS & ACHIEVEMENTS ======================== -->
+        <section id="certifications" class="certifications">
+            <div class="section-header fade-in">
+                <h2>Certifications & Achievements</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">Recognized skills and accomplishments that demonstrate my expertise.</p>
+            </div>
+            <div class="certifications-grid fade-in stagger">
+                <div class="cert-card tilt-element" data-cert="python">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo" class="cert-logo">
+                    </div>
+                    <h3>Python Programming</h3>
+                    <p class="cert-short-desc">Master Python fundamentals and advanced concepts for development and data science applications.</p>
+                </div>
+
+                <div class="cert-card tilt-element" data-cert="pinnacle">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/star.svg" alt="Pinnacle Plus badge logo" class="cert-logo">
+                    </div>
+                    <h3>Pinnacle Plus</h3>
+                    <p class="cert-short-desc">Outstanding performance recognition in technical excellence and professional competencies.</p>
+                </div>
+
+                <div class="cert-card tilt-element" data-cert="blackbelt">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/award.svg" alt="Blackbelt award logo" class="cert-logo">
+                    </div>
+                    <h3>Blackbelt</h3>
+                    <p class="cert-short-desc">Mastery level expertise through rigorous training and technical domain specialization.</p>
+                </div>
+
+                <div class="cert-card tilt-element" data-cert="webdev">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="Web Development logo" class="cert-logo">
+                    </div>
+                    <h3>Web Development</h3>
+                    <p class="cert-short-desc">Comprehensive knowledge in modern frameworks, responsive design, and full-stack architecture.</p>
+                </div>
+
+                <div class="cert-card tilt-element" data-cert="aws">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS logo" class="cert-logo cert-logo-wide">
+                    </div>
+                    <h3>AWS Cloud Foundations</h3>
+                    <p class="cert-short-desc">Foundational cloud architecture knowledge and AWS deployment best practices expertise.</p>
+                </div>
+
+                <div class="cert-card tilt-element" data-cert="hackathon">
+                    <div class="cert-icon">
+                        <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/trophy.svg" alt="Hackathon trophy logo" class="cert-logo">
+                    </div>
+                    <h3>Hackathon Awards</h3>
+                    <p class="cert-short-desc">10+ participations with multiple wins demonstrating innovation and problem-solving excellence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate Modal -->
+        <div id="certModal" class="cert-modal">
+            <div class="cert-modal-content">
+                <button class="cert-modal-close">&times;</button>
+                <div class="cert-modal-body">
+                    <div class="cert-modal-icon"></div>
+                    <h2 id="certTitle"></h2>
+                    <p id="certDescription"></p>
+                    <a href="#" class="cert-modal-btn">View Certificate</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================== PROJECTS ======================== -->
+        <section id="projects" class="projects">
+            <div class="section-header fade-in">
+                <h2>Projects</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">A selection of projects I've built and am proud of.</p>
+            </div>
+
+            <div class="project-filters fade-in">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+                <button class="filter-btn" data-filter="ai">AI / Education</button>
+                <button class="filter-btn" data-filter="fintech">FinTech</button>
+            </div>
+
+            <div class="projects-grid fade-in stagger">
+                <div class="project-card tilt-element" data-category="healthcare">
+                    <div class="project-card-header">
+                        <i class="fa-solid fa-staff-snake project-icon"></i>
+                        <h3>Medzora</h3>
+                        <p class="project-category">Healthcare System</p>
+                    </div>
+                    <div class="project-card-body">
+                        <p>A comprehensive healthcare system aimed at optimizing patient data management and enhancing medical workflows for better outcomes.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gopinath-v-07/Medzora1.git" aria-label="GitHub"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-element" data-category="ai">
+                    <div class="project-card-header">
+                        <i class="fa-solid fa-graduation-cap project-icon"></i>
+                        <h3>Edupath</h3>
+                        <p class="project-category">AI Learning Platform</p>
+                    </div>
+                    <div class="project-card-body">
+                        <p>An AI-based Adaptive Learning & Student Performance Analysis System to personalize educational experiences using ML models.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GenAI</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">ML</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gopinath-v-07/EduPath.git" aria-label="GitHub"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-element" data-category="fintech">
+                    <div class="project-card-header">
+                        <i class="fa-solid fa-shield-halved project-icon"></i>
+                        <h3>FraudDetector</h3>
+                        <p class="project-category">FinTech System</p>
+                    </div>
+                    <div class="project-card-body">
+                        <p>A robust machine learning system for detecting fraudulent transaction activities in banking environments with high accuracy.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ML</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Data Science</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Gopinath-v-07/Fraud_detection_web.git" aria-label="GitHub"><i class="fa-brands fa-github"></i> Code</a>
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CONTACT ======================== -->
+        <section id="contact" class="contact">
+            <div class="section-header fade-in">
+                <h2>Contact Me</h2>
+                <div class="header-line"></div>
+                <p class="section-sub">Let's build something amazing together.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info tilt-element fade-left">
+                    <h3>Get In Touch</h3>
+                    <p>I'm currently looking for new opportunities. Whether you have a question, a project, or just want to say hi — my inbox is always open!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+917603960895">+91 7603960895</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:gopinath.v.official.01@gmail.com">gopinath.v.official.01@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <span style="font-size:.92rem; font-weight:600;">Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container tilt-element fade-right">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="What's on your mind?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary submit-btn" id="submit-btn">
+                            <span class="btn-shine"></span>
+                            <span class="btn-label"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+                        </button>
+                    </form>
+                    <div id="form-status" class="form-status"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-brand">Gopinath V</p>
+            <p class="footer-tagline">Crafting digital experiences with passion & precision.</p>
+            <div class="social-links">
+                <a id="linkedin-link" href="https://www.linkedin.com/in/gopinath-v" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="mailto:gopinath.v.official.01@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="footer-copy">&copy; <span id="current-year"></span> Gopinath V. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
